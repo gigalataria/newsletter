@@ -1,99 +1,152 @@
 body {
-    background-color: #222;
-    font-family: Arial, sans-serif;
-    display: flex;
-    justify-content: center;
+  background-color: hsl(235, 18%, 26%);
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
 }
 
 .container {
-    width: 304px;
-    background-color: white;
-    margin-top: 3px;
-    border-radius: 12px;
-    overflow: hidden;
+  width: 304px;
+  background-color: white;
+  margin-top: 3px;
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 .top {
-    height: 230px;
+  height: 230px;
 }
 
 .top-image {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
 }
 
 .content {
-    padding: 20px;
+  padding: 20px;
 }
 
 h1 {
-    color: #242640;
-    font-size: 30px;
-    margin-top: 12px;
-    margin-bottom: 18px;
+  color: #242640;
+  font-size: 30px;
+  margin-top: 12px;
+  margin-bottom: 18px;
 }
 
 p {
-    font-size: 14px;
-    line-height: 20px;
-    color: #333;
+  font-size: 14px;
+  line-height: 20px;
+  color: #333;
 }
 
 ul {
-    padding-left: 0;
-    list-style: none;
-    margin-top: 18px;
-    margin-bottom: 28px;
+  padding-left: 0;
+  list-style: none;
+  margin-top: 18px;
+  margin-bottom: 28px;
 }
 
 li {
-    font-size: 14px;
-    margin-bottom: 13px;
-    padding-left: 30px;
-    position: relative;
-    line-height: 20px;
+  font-size: 14px;
+  margin-bottom: 13px;
+  padding-left: 30px;
+  position: relative;
+  line-height: 20px;
 }
 
 li::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 1px;
-    width: 18px;
-    height: 18px;
-    background-image: url("assets/images/icon-success.svg");
-    background-size: contain;
-    background-repeat: no-repeat;
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1px;
+  width: 18px;
+  height: 18px;
+  background-image: url("assets/images/icon-success.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
 }
 
 label {
-    font-size: 11px;
-    font-weight: bold;
-    display: block;
-    margin-top: 25px;
-    margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: bold;
+  display: block;
+  margin-top: 25px;
+  margin-bottom: 8px;
 }
 
 input {
-    width: 100%;
-    box-sizing: border-box;
-    padding: 15px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
 }
 
 button {
-    width: 100%;
-    padding: 15px;
-    margin-top: 18px;
-    margin-bottom: 12px;
-    background-color: #242640;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    font-size: 13px;
-    font-weight: bold;
-    cursor: pointer;
+  width: 100%;
+  padding: 15px;
+  margin-top: 18px;
+  margin-bottom: 12px;
+  background-color: #242640;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.right {
+  display: none;
+}
+
+@media (min-width: 1440px) {
+  body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 900px;
+    height: 600px;
+    padding: 10px;
+  }
+
+  .right {
+    display: block;
+  }
+
+  .top {
+    display: none;
+  }
+
+  h1 {
+    font-size: 60px;
+  }
+
+  p {
+    font-size: 20px;
+  }
+
+  ul {
+    width: 400px;
+    height: 100px;
+  }
+
+  input {
+    width: 350px;
+    height: 50px;
+  }
+
+  button {
+    width: 350px;
+    height: 50px;
+  }
 }
